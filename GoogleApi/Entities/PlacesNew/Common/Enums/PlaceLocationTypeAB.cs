@@ -2053,5 +2053,1067 @@ public enum PlaceLocationTypeAb
     /// Town Square.
     /// </summary>
     [EnumMember(Value = "town_square")]
-    TownSquare
+    TownSquare,
+
+    /// <summary>
+    /// Ebike Charging Station.
+    /// </summary>
+    [EnumMember(Value = "ebike_charging_station")]
+    EbikeChargingStation,
+
+    /// <summary>
+    /// Parking Garage.
+    /// </summary>
+    [EnumMember(Value = "parking_garage")]
+    ParkingGarage,
+
+    /// <summary>
+    /// Parking Lot.
+    /// </summary>
+    [EnumMember(Value = "parking_lot")]
+    ParkingLot,
+
+    /// <summary>
+    /// Tire Shop.
+    /// </summary>
+    [EnumMember(Value = "tire_shop")]
+    TireShop,
+
+    /// <summary>
+    /// Truck Dealer.
+    /// </summary>
+    [EnumMember(Value = "truck_dealer")]
+    TruckDealer,
+
+    /// <summary>
+    /// Business Center.
+    /// </summary>
+    [EnumMember(Value = "business_center")]
+    BusinessCenter,
+
+    /// <summary>
+    /// Coworking Space.
+    /// </summary>
+    [EnumMember(Value = "coworking_space")]
+    CoworkingSpace,
+
+    /// <summary>
+    /// Manufacturer.
+    /// </summary>
+    [EnumMember(Value = "manufacturer")]
+    Manufacturer,
+
+    /// <summary>
+    /// Supplier.
+    /// </summary>
+    [EnumMember(Value = "supplier")]
+    Supplier,
+
+    /// <summary>
+    /// Television Studio.
+    /// </summary>
+    [EnumMember(Value = "television_studio")]
+    TelevisionStudio,
+
+    /// <summary>
+    /// Art Museum.
+    /// </summary>
+    [EnumMember(Value = "art_museum")]
+    ArtMuseum,
+
+    /// <summary>
+    /// Castle.
+    /// </summary>
+    [EnumMember(Value = "castle")]
+    Castle,
+
+    /// <summary>
+    /// Fountain.
+    /// </summary>
+    [EnumMember(Value = "fountain")]
+    Fountain,
+
+    /// <summary>
+    /// History Museum.
+    /// </summary>
+    [EnumMember(Value = "history_museum")]
+    HistoryMuseum,
+
+    /// <summary>
+    /// Academic Department.
+    /// </summary>
+    [EnumMember(Value = "academic_department")]
+    AcademicDepartment,
+
+    /// <summary>
+    /// Educational Institution.
+    /// </summary>
+    [EnumMember(Value = "educational_institution")]
+    EducationalInstitution,
+
+    /// <summary>
+    /// Research Institute.
+    /// </summary>
+    [EnumMember(Value = "research_institute")]
+    ResearchInstitute,
+
+    /// <summary>
+    /// City Park.
+    /// </summary>
+    [EnumMember(Value = "city_park")]
+    CityPark,
+
+    /// <summary>
+    /// Go Karting Venue.
+    /// </summary>
+    [EnumMember(Value = "go_karting_venue")]
+    GoKartingVenue,
+
+    /// <summary>
+    /// Indoor Playground.
+    /// </summary>
+    [EnumMember(Value = "indoor_playground")]
+    IndoorPlayground,
+
+    /// <summary>
+    /// Live Music Venue.
+    /// </summary>
+    [EnumMember(Value = "live_music_venue")]
+    LiveMusicVenue,
+
+    /// <summary>
+    /// Miniature Golf Course.
+    /// </summary>
+    [EnumMember(Value = "miniature_golf_course")]
+    MiniatureGolfCourse,
+
+    /// <summary>
+    /// Paintball Center.
+    /// </summary>
+    [EnumMember(Value = "paintball_center")]
+    PaintballCenter,
+
+    /// <summary>
+    /// Vineyard.
+    /// </summary>
+    [EnumMember(Value = "vineyard")]
+    Vineyard,
+
+    /// <summary>
+    /// Argentinian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "argentinian_restaurant")]
+    ArgentinianRestaurant,
+
+    /// <summary>
+    /// Asian Fusion Restaurant.
+    /// </summary>
+    [EnumMember(Value = "asian_fusion_restaurant")]
+    AsianFusionRestaurant,
+
+    /// <summary>
+    /// Australian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "australian_restaurant")]
+    AustralianRestaurant,
+
+    /// <summary>
+    /// Austrian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "austrian_restaurant")]
+    AustrianRestaurant,
+
+    /// <summary>
+    /// Bangladeshi Restaurant.
+    /// </summary>
+    [EnumMember(Value = "bangladeshi_restaurant")]
+    BangladeshiRestaurant,
+
+    /// <summary>
+    /// Basque Restaurant.
+    /// </summary>
+    [EnumMember(Value = "basque_restaurant")]
+    BasqueRestaurant,
+
+    /// <summary>
+    /// Bavarian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "bavarian_restaurant")]
+    BavarianRestaurant,
+
+    /// <summary>
+    /// Beer Garden.
+    /// </summary>
+    [EnumMember(Value = "beer_garden")]
+    BeerGarden,
+
+    /// <summary>
+    /// Belgian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "belgian_restaurant")]
+    BelgianRestaurant,
+
+    /// <summary>
+    /// Bistro.
+    /// </summary>
+    [EnumMember(Value = "bistro")]
+    Bistro,
+
+    /// <summary>
+    /// Brewery.
+    /// </summary>
+    [EnumMember(Value = "brewery")]
+    Brewery,
+
+    /// <summary>
+    /// Brewpub.
+    /// </summary>
+    [EnumMember(Value = "brewpub")]
+    Brewpub,
+
+    /// <summary>
+    /// British Restaurant.
+    /// </summary>
+    [EnumMember(Value = "british_restaurant")]
+    BritishRestaurant,
+
+    /// <summary>
+    /// Burmese Restaurant.
+    /// </summary>
+    [EnumMember(Value = "burmese_restaurant")]
+    BurmeseRestaurant,
+
+    /// <summary>
+    /// Burrito Restaurant.
+    /// </summary>
+    [EnumMember(Value = "burrito_restaurant")]
+    BurritoRestaurant,
+
+    /// <summary>
+    /// Cajun Restaurant.
+    /// </summary>
+    [EnumMember(Value = "cajun_restaurant")]
+    CajunRestaurant,
+
+    /// <summary>
+    /// Cake Shop.
+    /// </summary>
+    [EnumMember(Value = "cake_shop")]
+    CakeShop,
+
+    /// <summary>
+    /// Californian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "californian_restaurant")]
+    CalifornianRestaurant,
+
+    /// <summary>
+    /// Cambodian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "cambodian_restaurant")]
+    CambodianRestaurant,
+
+    /// <summary>
+    /// Cantonese Restaurant.
+    /// </summary>
+    [EnumMember(Value = "cantonese_restaurant")]
+    CantoneseRestaurant,
+
+    /// <summary>
+    /// Caribbean Restaurant.
+    /// </summary>
+    [EnumMember(Value = "caribbean_restaurant")]
+    CaribbeanRestaurant,
+
+    /// <summary>
+    /// Chicken Restaurant.
+    /// </summary>
+    [EnumMember(Value = "chicken_restaurant")]
+    ChickenRestaurant,
+
+    /// <summary>
+    /// Chicken Wings Restaurant.
+    /// </summary>
+    [EnumMember(Value = "chicken_wings_restaurant")]
+    ChickenWingsRestaurant,
+
+    /// <summary>
+    /// Chilean Restaurant.
+    /// </summary>
+    [EnumMember(Value = "chilean_restaurant")]
+    ChileanRestaurant,
+
+    /// <summary>
+    /// Chinese Noodle Restaurant.
+    /// </summary>
+    [EnumMember(Value = "chinese_noodle_restaurant")]
+    ChineseNoodleRestaurant,
+
+    /// <summary>
+    /// Cocktail Bar.
+    /// </summary>
+    [EnumMember(Value = "cocktail_bar")]
+    CocktailBar,
+
+    /// <summary>
+    /// Coffee Roastery.
+    /// </summary>
+    [EnumMember(Value = "coffee_roastery")]
+    CoffeeRoastery,
+
+    /// <summary>
+    /// Coffee Stand.
+    /// </summary>
+    [EnumMember(Value = "coffee_stand")]
+    CoffeeStand,
+
+    /// <summary>
+    /// Colombian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "colombian_restaurant")]
+    ColombianRestaurant,
+
+    /// <summary>
+    /// Croatian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "croatian_restaurant")]
+    CroatianRestaurant,
+
+    /// <summary>
+    /// Cuban Restaurant.
+    /// </summary>
+    [EnumMember(Value = "cuban_restaurant")]
+    CubanRestaurant,
+
+    /// <summary>
+    /// Czech Restaurant.
+    /// </summary>
+    [EnumMember(Value = "czech_restaurant")]
+    CzechRestaurant,
+
+    /// <summary>
+    /// Danish Restaurant.
+    /// </summary>
+    [EnumMember(Value = "danish_restaurant")]
+    DanishRestaurant,
+
+    /// <summary>
+    /// Dim Sum Restaurant.
+    /// </summary>
+    [EnumMember(Value = "dim_sum_restaurant")]
+    DimSumRestaurant,
+
+    /// <summary>
+    /// Dumpling Restaurant.
+    /// </summary>
+    [EnumMember(Value = "dumpling_restaurant")]
+    DumplingRestaurant,
+
+    /// <summary>
+    /// Dutch Restaurant.
+    /// </summary>
+    [EnumMember(Value = "dutch_restaurant")]
+    DutchRestaurant,
+
+    /// <summary>
+    /// Eastern European Restaurant.
+    /// </summary>
+    [EnumMember(Value = "eastern_european_restaurant")]
+    EasternEuropeanRestaurant,
+
+    /// <summary>
+    /// Ethiopian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "ethiopian_restaurant")]
+    EthiopianRestaurant,
+
+    /// <summary>
+    /// European Restaurant.
+    /// </summary>
+    [EnumMember(Value = "european_restaurant")]
+    EuropeanRestaurant,
+
+    /// <summary>
+    /// Falafel Restaurant.
+    /// </summary>
+    [EnumMember(Value = "falafel_restaurant")]
+    FalafelRestaurant,
+
+    /// <summary>
+    /// Family Restaurant.
+    /// </summary>
+    [EnumMember(Value = "family_restaurant")]
+    FamilyRestaurant,
+
+    /// <summary>
+    /// Filipino Restaurant.
+    /// </summary>
+    [EnumMember(Value = "filipino_restaurant")]
+    FilipinoRestaurant,
+
+    /// <summary>
+    /// Fish And Chips Restaurant.
+    /// </summary>
+    [EnumMember(Value = "fish_and_chips_restaurant")]
+    FishAndChipsRestaurant,
+
+    /// <summary>
+    /// Fondue Restaurant.
+    /// </summary>
+    [EnumMember(Value = "fondue_restaurant")]
+    FondueRestaurant,
+
+    /// <summary>
+    /// Fusion Restaurant.
+    /// </summary>
+    [EnumMember(Value = "fusion_restaurant")]
+    FusionRestaurant,
+
+    /// <summary>
+    /// Gastropub.
+    /// </summary>
+    [EnumMember(Value = "gastropub")]
+    Gastropub,
+
+    /// <summary>
+    /// German Restaurant.
+    /// </summary>
+    [EnumMember(Value = "german_restaurant")]
+    GermanRestaurant,
+
+    /// <summary>
+    /// Gyro Restaurant.
+    /// </summary>
+    [EnumMember(Value = "gyro_restaurant")]
+    GyroRestaurant,
+
+    /// <summary>
+    /// Halal Restaurant.
+    /// </summary>
+    [EnumMember(Value = "halal_restaurant")]
+    HalalRestaurant,
+
+    /// <summary>
+    /// Hawaiian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "hawaiian_restaurant")]
+    HawaiianRestaurant,
+
+    /// <summary>
+    /// Hookah Bar.
+    /// </summary>
+    [EnumMember(Value = "hookah_bar")]
+    HookahBar,
+
+    /// <summary>
+    /// Hot Dog Restaurant.
+    /// </summary>
+    [EnumMember(Value = "hot_dog_restaurant")]
+    HotDogRestaurant,
+
+    /// <summary>
+    /// Hot Dog Stand.
+    /// </summary>
+    [EnumMember(Value = "hot_dog_stand")]
+    HotDogStand,
+
+    /// <summary>
+    /// Hot Pot Restaurant.
+    /// </summary>
+    [EnumMember(Value = "hot_pot_restaurant")]
+    HotPotRestaurant,
+
+    /// <summary>
+    /// Hungarian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "hungarian_restaurant")]
+    HungarianRestaurant,
+
+    /// <summary>
+    /// Irish Pub.
+    /// </summary>
+    [EnumMember(Value = "irish_pub")]
+    IrishPub,
+
+    /// <summary>
+    /// Irish Restaurant.
+    /// </summary>
+    [EnumMember(Value = "irish_restaurant")]
+    IrishRestaurant,
+
+    /// <summary>
+    /// Israeli Restaurant.
+    /// </summary>
+    [EnumMember(Value = "israeli_restaurant")]
+    IsraeliRestaurant,
+
+    /// <summary>
+    /// Japanese Curry Restaurant.
+    /// </summary>
+    [EnumMember(Value = "japanese_curry_restaurant")]
+    JapaneseCurryRestaurant,
+
+    /// <summary>
+    /// Japanese Izakaya Restaurant.
+    /// </summary>
+    [EnumMember(Value = "japanese_izakaya_restaurant")]
+    JapaneseIzakayaRestaurant,
+
+    /// <summary>
+    /// Kebab Shop.
+    /// </summary>
+    [EnumMember(Value = "kebab_shop")]
+    KebabShop,
+
+    /// <summary>
+    /// Korean Barbecue Restaurant.
+    /// </summary>
+    [EnumMember(Value = "korean_barbecue_restaurant")]
+    KoreanBarbecueRestaurant,
+
+    /// <summary>
+    /// Latin American Restaurant.
+    /// </summary>
+    [EnumMember(Value = "latin_american_restaurant")]
+    LatinAmericanRestaurant,
+
+    /// <summary>
+    /// Lounge Bar.
+    /// </summary>
+    [EnumMember(Value = "lounge_bar")]
+    LoungeBar,
+
+    /// <summary>
+    /// Malaysian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "malaysian_restaurant")]
+    MalaysianRestaurant,
+
+    /// <summary>
+    /// Mongolian Barbecue Restaurant.
+    /// </summary>
+    [EnumMember(Value = "mongolian_barbecue_restaurant")]
+    MongolianBarbecueRestaurant,
+
+    /// <summary>
+    /// Moroccan Restaurant.
+    /// </summary>
+    [EnumMember(Value = "moroccan_restaurant")]
+    MoroccanRestaurant,
+
+    /// <summary>
+    /// Noodle Shop.
+    /// </summary>
+    [EnumMember(Value = "noodle_shop")]
+    NoodleShop,
+
+    /// <summary>
+    /// North Indian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "north_indian_restaurant")]
+    NorthIndianRestaurant,
+
+    /// <summary>
+    /// Oyster Bar Restaurant.
+    /// </summary>
+    [EnumMember(Value = "oyster_bar_restaurant")]
+    OysterBarRestaurant,
+
+    /// <summary>
+    /// Pakistani Restaurant.
+    /// </summary>
+    [EnumMember(Value = "pakistani_restaurant")]
+    PakistaniRestaurant,
+
+    /// <summary>
+    /// Pastry Shop.
+    /// </summary>
+    [EnumMember(Value = "pastry_shop")]
+    PastryShop,
+
+    /// <summary>
+    /// Persian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "persian_restaurant")]
+    PersianRestaurant,
+
+    /// <summary>
+    /// Peruvian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "peruvian_restaurant")]
+    PeruvianRestaurant,
+
+    /// <summary>
+    /// Pizza Delivery.
+    /// </summary>
+    [EnumMember(Value = "pizza_delivery")]
+    PizzaDelivery,
+
+    /// <summary>
+    /// Polish Restaurant.
+    /// </summary>
+    [EnumMember(Value = "polish_restaurant")]
+    PolishRestaurant,
+
+    /// <summary>
+    /// Portuguese Restaurant.
+    /// </summary>
+    [EnumMember(Value = "portuguese_restaurant")]
+    PortugueseRestaurant,
+
+    /// <summary>
+    /// Romanian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "romanian_restaurant")]
+    RomanianRestaurant,
+
+    /// <summary>
+    /// Russian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "russian_restaurant")]
+    RussianRestaurant,
+
+    /// <summary>
+    /// Salad Shop.
+    /// </summary>
+    [EnumMember(Value = "salad_shop")]
+    SaladShop,
+
+    /// <summary>
+    /// Scandinavian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "scandinavian_restaurant")]
+    ScandinavianRestaurant,
+
+    /// <summary>
+    /// Shawarma Restaurant.
+    /// </summary>
+    [EnumMember(Value = "shawarma_restaurant")]
+    ShawarmaRestaurant,
+
+    /// <summary>
+    /// Snack Bar.
+    /// </summary>
+    [EnumMember(Value = "snack_bar")]
+    SnackBar,
+
+    /// <summary>
+    /// Soul Food Restaurant.
+    /// </summary>
+    [EnumMember(Value = "soul_food_restaurant")]
+    SoulFoodRestaurant,
+
+    /// <summary>
+    /// Soup Restaurant.
+    /// </summary>
+    [EnumMember(Value = "soup_restaurant")]
+    SoupRestaurant,
+
+    /// <summary>
+    /// South American Restaurant.
+    /// </summary>
+    [EnumMember(Value = "south_american_restaurant")]
+    SouthAmericanRestaurant,
+
+    /// <summary>
+    /// South Indian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "south_indian_restaurant")]
+    SouthIndianRestaurant,
+
+    /// <summary>
+    /// Southwestern US Restaurant.
+    /// </summary>
+    [EnumMember(Value = "southwestern_us_restaurant")]
+    SouthwesternUsRestaurant,
+
+    /// <summary>
+    /// Sports Bar.
+    /// </summary>
+    [EnumMember(Value = "sports_bar")]
+    SportsBar,
+
+    /// <summary>
+    /// Sri Lankan Restaurant.
+    /// </summary>
+    [EnumMember(Value = "sri_lankan_restaurant")]
+    SriLankanRestaurant,
+
+    /// <summary>
+    /// Swiss Restaurant.
+    /// </summary>
+    [EnumMember(Value = "swiss_restaurant")]
+    SwissRestaurant,
+
+    /// <summary>
+    /// Taco Restaurant.
+    /// </summary>
+    [EnumMember(Value = "taco_restaurant")]
+    TacoRestaurant,
+
+    /// <summary>
+    /// Taiwanese Restaurant.
+    /// </summary>
+    [EnumMember(Value = "taiwanese_restaurant")]
+    TaiwaneseRestaurant,
+
+    /// <summary>
+    /// Tapas Restaurant.
+    /// </summary>
+    [EnumMember(Value = "tapas_restaurant")]
+    TapasRestaurant,
+
+    /// <summary>
+    /// Tex Mex Restaurant.
+    /// </summary>
+    [EnumMember(Value = "tex_mex_restaurant")]
+    TexMexRestaurant,
+
+    /// <summary>
+    /// Tibetan Restaurant.
+    /// </summary>
+    [EnumMember(Value = "tibetan_restaurant")]
+    TibetanRestaurant,
+
+    /// <summary>
+    /// Tonkatsu Restaurant.
+    /// </summary>
+    [EnumMember(Value = "tonkatsu_restaurant")]
+    TonkatsuRestaurant,
+
+    /// <summary>
+    /// Ukrainian Restaurant.
+    /// </summary>
+    [EnumMember(Value = "ukrainian_restaurant")]
+    UkrainianRestaurant,
+
+    /// <summary>
+    /// Western Restaurant.
+    /// </summary>
+    [EnumMember(Value = "western_restaurant")]
+    WesternRestaurant,
+
+    /// <summary>
+    /// Winery.
+    /// </summary>
+    [EnumMember(Value = "winery")]
+    Winery,
+
+    /// <summary>
+    /// Yakiniku Restaurant.
+    /// </summary>
+    [EnumMember(Value = "yakiniku_restaurant")]
+    YakinikuRestaurant,
+
+    /// <summary>
+    /// Yakitori Restaurant.
+    /// </summary>
+    [EnumMember(Value = "yakitori_restaurant")]
+    YakitoriRestaurant,
+
+    /// <summary>
+    /// General Hospital.
+    /// </summary>
+    [EnumMember(Value = "general_hospital")]
+    GeneralHospital,
+
+    /// <summary>
+    /// Massage Spa.
+    /// </summary>
+    [EnumMember(Value = "massage_spa")]
+    MassageSpa,
+
+    /// <summary>
+    /// Medical Center.
+    /// </summary>
+    [EnumMember(Value = "medical_center")]
+    MedicalCenter,
+
+    /// <summary>
+    /// Medical Clinic.
+    /// </summary>
+    [EnumMember(Value = "medical_clinic")]
+    MedicalClinic,
+
+    /// <summary>
+    /// Island.
+    /// </summary>
+    [EnumMember(Value = "island")]
+    Island,
+
+    /// <summary>
+    /// Lake.
+    /// </summary>
+    [EnumMember(Value = "lake")]
+    Lake,
+
+    /// <summary>
+    /// Mountain Peak.
+    /// </summary>
+    [EnumMember(Value = "mountain_peak")]
+    MountainPeak,
+
+    /// <summary>
+    /// Nature Preserve.
+    /// </summary>
+    [EnumMember(Value = "nature_preserve")]
+    NaturePreserve,
+
+    /// <summary>
+    /// River.
+    /// </summary>
+    [EnumMember(Value = "river")]
+    River,
+
+    /// <summary>
+    /// Scenic Spot.
+    /// </summary>
+    [EnumMember(Value = "scenic_spot")]
+    ScenicSpot,
+
+    /// <summary>
+    /// Woods.
+    /// </summary>
+    [EnumMember(Value = "woods")]
+    Woods,
+
+    /// <summary>
+    /// Buddhist Temple.
+    /// </summary>
+    [EnumMember(Value = "buddhist_temple")]
+    BuddhistTemple,
+
+    /// <summary>
+    /// Shinto Shrine.
+    /// </summary>
+    [EnumMember(Value = "shinto_shrine")]
+    ShintoShrine,
+
+    /// <summary>
+    /// Aircraft Rental Service.
+    /// </summary>
+    [EnumMember(Value = "aircraft_rental_service")]
+    AircraftRentalService,
+
+    /// <summary>
+    /// Association Or Organization.
+    /// </summary>
+    [EnumMember(Value = "association_or_organization")]
+    AssociationOrOrganization,
+
+    /// <summary>
+    /// Chauffeur Service.
+    /// </summary>
+    [EnumMember(Value = "chauffeur_service")]
+    ChauffeurService,
+
+    /// <summary>
+    /// Employment Agency.
+    /// </summary>
+    [EnumMember(Value = "employment_agency")]
+    EmploymentAgency,
+
+    /// <summary>
+    /// Marketing Consultant.
+    /// </summary>
+    [EnumMember(Value = "marketing_consultant")]
+    MarketingConsultant,
+
+    /// <summary>
+    /// Non Profit Organization.
+    /// </summary>
+    [EnumMember(Value = "non_profit_organization")]
+    NonProfitOrganization,
+
+    /// <summary>
+    /// Pet Boarding Service.
+    /// </summary>
+    [EnumMember(Value = "pet_boarding_service")]
+    PetBoardingService,
+
+    /// <summary>
+    /// Pet Care.
+    /// </summary>
+    [EnumMember(Value = "pet_care")]
+    PetCare,
+
+    /// <summary>
+    /// Service.
+    /// </summary>
+    [EnumMember(Value = "service")]
+    Service,
+
+    /// <summary>
+    /// Shipping Service.
+    /// </summary>
+    [EnumMember(Value = "shipping_service")]
+    ShippingService,
+
+    /// <summary>
+    /// Building Materials Store.
+    /// </summary>
+    [EnumMember(Value = "building_materials_store")]
+    BuildingMaterialsStore,
+
+    /// <summary>
+    /// Cosmetics Store.
+    /// </summary>
+    [EnumMember(Value = "cosmetics_store")]
+    CosmeticsStore,
+
+    /// <summary>
+    /// Discount Supermarket.
+    /// </summary>
+    [EnumMember(Value = "discount_supermarket")]
+    DiscountSupermarket,
+
+    /// <summary>
+    /// Farmers Market.
+    /// </summary>
+    [EnumMember(Value = "farmers_market")]
+    FarmersMarket,
+
+    /// <summary>
+    /// Flea Market.
+    /// </summary>
+    [EnumMember(Value = "flea_market")]
+    FleaMarket,
+
+    /// <summary>
+    /// Garden Center.
+    /// </summary>
+    [EnumMember(Value = "garden_center")]
+    GardenCenter,
+
+    /// <summary>
+    /// General Store.
+    /// </summary>
+    [EnumMember(Value = "general_store")]
+    GeneralStore,
+
+    /// <summary>
+    /// Health Food Store.
+    /// </summary>
+    [EnumMember(Value = "health_food_store")]
+    HealthFoodStore,
+
+    /// <summary>
+    /// Hypermarket.
+    /// </summary>
+    [EnumMember(Value = "hypermarket")]
+    Hypermarket,
+
+    /// <summary>
+    /// Sportswear Store.
+    /// </summary>
+    [EnumMember(Value = "sportswear_store")]
+    SportswearStore,
+
+    /// <summary>
+    /// Tea Store.
+    /// </summary>
+    [EnumMember(Value = "tea_store")]
+    TeaStore,
+
+    /// <summary>
+    /// Thrift Store.
+    /// </summary>
+    [EnumMember(Value = "thrift_store")]
+    ThriftStore,
+
+    /// <summary>
+    /// Toy Store.
+    /// </summary>
+    [EnumMember(Value = "toy_store")]
+    ToyStore,
+
+    /// <summary>
+    /// Womens Clothing Store.
+    /// </summary>
+    [EnumMember(Value = "womens_clothing_store")]
+    WomensClothingStore,
+
+    /// <summary>
+    /// Fishing Pier.
+    /// </summary>
+    [EnumMember(Value = "fishing_pier")]
+    FishingPier,
+
+    /// <summary>
+    /// Indoor Golf Course.
+    /// </summary>
+    [EnumMember(Value = "indoor_golf_course")]
+    IndoorGolfCourse,
+
+    /// <summary>
+    /// Race Course.
+    /// </summary>
+    [EnumMember(Value = "race_course")]
+    RaceCourse,
+
+    /// <summary>
+    /// Sports School.
+    /// </summary>
+    [EnumMember(Value = "sports_school")]
+    SportsSchool,
+
+    /// <summary>
+    /// Tennis Court.
+    /// </summary>
+    [EnumMember(Value = "tennis_court")]
+    TennisCourt,
+
+    /// <summary>
+    /// Bike Sharing Station.
+    /// </summary>
+    [EnumMember(Value = "bike_sharing_station")]
+    BikeSharingStation,
+
+    /// <summary>
+    /// Bridge.
+    /// </summary>
+    [EnumMember(Value = "bridge")]
+    Bridge,
+
+    /// <summary>
+    /// Ferry Service.
+    /// </summary>
+    [EnumMember(Value = "ferry_service")]
+    FerryService,
+
+    /// <summary>
+    /// Taxi Service.
+    /// </summary>
+    [EnumMember(Value = "taxi_service")]
+    TaxiService,
+
+    /// <summary>
+    /// Toll Station.
+    /// </summary>
+    [EnumMember(Value = "toll_station")]
+    TollStation,
+
+    /// <summary>
+    /// Train Ticket Office.
+    /// </summary>
+    [EnumMember(Value = "train_ticket_office")]
+    TrainTicketOffice,
+
+    /// <summary>
+    /// Tram Stop.
+    /// </summary>
+    [EnumMember(Value = "tram_stop")]
+    TramStop,
+
+    /// <summary>
+    /// Transit Stop.
+    /// </summary>
+    [EnumMember(Value = "transit_stop")]
+    TransitStop,
+
+    /// <summary>
+    /// Transportation Service.
+    /// </summary>
+    [EnumMember(Value = "transportation_service")]
+    TransportationService
 }
