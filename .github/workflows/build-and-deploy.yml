@@ -8,7 +8,7 @@ on:
       - master 
 env:
   APP_NAME: GoogleApi
-  VERSION: 5.8.19
+  VERSION: 5.8.20
   NUGET_HOST: https://api.nuget.org/v3/index.json
 jobs:
   build-and-deploy:
