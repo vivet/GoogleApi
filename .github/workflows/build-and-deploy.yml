@@ -8,7 +8,7 @@ on:
       - master 
 env:
   APP_NAME: GoogleApi
-  VERSION: 5.8.20
+  VERSION: 5.8.21
   NUGET_HOST: https://api.nuget.org/v3/index.json
 jobs:
   build-and-deploy:
@@ -65,6 +65,7 @@ jobs:
         if: github.ref == 'refs/heads/master'
         uses: ncipollo/release-action@v1
         with:
+          immutableCreate: true
           tag: v${{ env.VERSION }}
           name: "Release ${{ env.VERSION }}"
           body: |
